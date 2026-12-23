@@ -78,6 +78,8 @@ This approach helps build both coding confidence and logical thinking.
 - **Week 9/**
   - `Day 1.ipynb`: Generative AI Basics — GenAI Concept Worksheet notebook covering Generative AI, LLMs, approximate tokenization practice, context-window budget checking, model families, 10-task Traditional ML vs. GenAI suitability comparison, prompt improvement exercise, context-window debugging lab, viva Q&A, and mini assessment.
   - `Day 2.ipynb` & `transformer_concept_diagram.png`: Transformers, Attention & Why LLMs Work notebook and visual concept diagram covering parallel Transformer architecture, `token -> embedding + positional encoding -> self-attention -> FFN -> output` pipeline, Query/Key/Value intuition, scaled dot-product attention simulation with causal masking, attention heatmap & next-token probability visualization, debugging labs (missing $\sqrt{d_k}$ scaling and causal mask leakage), viva Q&A, and mini assessment.
+  - `Day 3.ipynb`: Prompt Engineering Workbook — Prompt Structure notebook covering the 5 prompt pillars (`Role`, `Context`, `Task`, `Constraints`, `Output Format`), reusable `build_structured_prompt()` helper, 15 weak prompts rewritten into complete structured prompts with completeness scoring & bar chart comparison, debugging labs (conflicting constraints linter + XML delimiter isolation), viva Q&A, and own-words assessment.
+  - `Day 4.ipynb`: Structured-Output Prompt Set notebook covering zero-shot vs. few-shot prompting, Chain-of-Thought (CoT) alternatives (schema-embedded `"checks"`, two-step decomposition, rule checklists), 6 reliable JSON & Markdown table prompts, programmatic Python schema & table validators (`validate_json_output()`, `validate_markdown_table()`), debugging labs (Markdown-fenced JSON extraction & balanced few-shot / key-order audit), viva Q&A, and mini assessment.
 - `README.md`
 
 ## Current Progress
@@ -126,6 +128,8 @@ This approach helps build both coding confidence and logical thinking.
 | Week 8 | Day 4 | NLP Basics: Text Cleaning, Tokenization, Embeddings vs. TF-IDF & Text Classification Pipeline | Completed |
 | Week 9 | Day 1 | Generative AI Basics: LLMs, Tokens, Context Window, Model Families & 10-Task ML vs. GenAI Worksheet | Completed |
 | Week 9 | Day 2 | Transformers & Attention: `Token -> Attention -> Output` Visual Diagram, Scaled Dot-Product Attention & Debugging | Completed |
+| Week 9 | Day 3 | Prompt Engineering Structure: Role, Context, Task, Constraints, Output Format & 15 Rewritten Prompts | Completed |
+| Week 9 | Day 4 | Structured Outputs & Validation: Few-Shot, CoT Alternatives, Reliable JSON/Table Prompts & Python Validators | Completed |
 
 ## 60-Day AI & ML Mastery Program Roadmap
 
