@@ -80,6 +80,12 @@ This approach helps build both coding confidence and logical thinking.
   - `Day 2.ipynb` & `transformer_concept_diagram.png`: Transformers, Attention & Why LLMs Work notebook and visual concept diagram covering parallel Transformer architecture, `token -> embedding + positional encoding -> self-attention -> FFN -> output` pipeline, Query/Key/Value intuition, scaled dot-product attention simulation with causal masking, attention heatmap & next-token probability visualization, debugging labs (missing $\sqrt{d_k}$ scaling and causal mask leakage), viva Q&A, and mini assessment.
   - `Day 3.ipynb`: Prompt Engineering Workbook — Prompt Structure notebook covering the 5 prompt pillars (`Role`, `Context`, `Task`, `Constraints`, `Output Format`), reusable `build_structured_prompt()` helper, 15 weak prompts rewritten into complete structured prompts with completeness scoring & bar chart comparison, debugging labs (conflicting constraints linter + XML delimiter isolation), viva Q&A, and own-words assessment.
   - `Day 4.ipynb`: Structured-Output Prompt Set notebook covering zero-shot vs. few-shot prompting, Chain-of-Thought (CoT) alternatives (schema-embedded `"checks"`, two-step decomposition, rule checklists), 6 reliable JSON & Markdown table prompts, programmatic Python schema & table validators (`validate_json_output()`, `validate_markdown_table()`), debugging labs (Markdown-fenced JSON extraction & balanced few-shot / key-order audit), viva Q&A, and mini assessment.
+  - `Day 5.ipynb`: AI Productivity Report — GenAI Tools & Responsible Use notebook covering AI-assisted coding, research workflows, source-grounded summarization, structured document analysis, verification tests, debugging labs (catching hallucinated claims against source text & redacting PII/secrets before prompting), viva Q&A, and own-words assessment.
+- **Week 10/**
+  - `Day 1.ipynb`: LLM APIs notebook covering REST APIs, HTTP methods (`POST`), JSON serialization (`json.dumps()` / `json.loads()`), `Authorization: Bearer` authentication & API key safety, simulated OpenAI-compatible request/response parsing (`extract_assistant_text()`), Python `requests` & `openai` client patterns, reusable `ask_llm()` helper, debugging labs (`401`/`429`/empty-prompt validation), viva Q&A, and mini assessment.
+  - `Day 2.ipynb`: LLM Applications — Embeddings, Semantic Similarity & Vector Search notebook covering dense sentence embeddings (`all-MiniLM-L6-v2` via `sentence-transformers`), cosine similarity scoring, top-$k$ semantic retrieval, 1D vs. 2D embedding shape debugging lab, mini practical vector search task, and practice Q&A.
+  - `Day 3.ipynb`: GenAI & Prompt Engineering Assessment notebook covering a 25-question MCQ assessment with automated Python grading (`25/25`), hands-on prompt engineering challenge (3 structured rewrites + schema-validated few-shot CoT-alternative JSON), Python LLM API client practical scenarios (`200`, `401`, `429`, empty-prompt validation), debugging labs, and own-words explanations.
+  - `Day 4.ipynb`: Retrieval-Augmented Generation (RAG) prototype notebook covering end-to-end RAG pipeline (`Documents -> Chunking -> TF-IDF Indexing -> Retrieval -> Context Injection -> Evidence-Based Answer -> Citations`), word-based chunking with overlap, `TfidfVectorizer` cosine similarity search, grounded prompt construction, interactive policy-document extension exercise, common RAG pitfalls, and knowledge check Q&A.
 - `README.md`
 
 ## Current Progress
@@ -130,6 +136,11 @@ This approach helps build both coding confidence and logical thinking.
 | Week 9 | Day 2 | Transformers & Attention: `Token -> Attention -> Output` Visual Diagram, Scaled Dot-Product Attention & Debugging | Completed |
 | Week 9 | Day 3 | Prompt Engineering Structure: Role, Context, Task, Constraints, Output Format & 15 Rewritten Prompts | Completed |
 | Week 9 | Day 4 | Structured Outputs & Validation: Few-Shot, CoT Alternatives, Reliable JSON/Table Prompts & Python Validators | Completed |
+| Week 9 | Day 5 | GenAI Tools & Responsible Use: Summarization, Document Analysis, AI-Assisted Coding & Source Verification | Completed |
+| Week 10 | Day 1 | LLM APIs: REST Requests, JSON, Authentication Safety, Simulated & Client API Workflows & Debugging | Completed |
+| Week 10 | Day 2 | LLM Applications: Sentence Embeddings (`all-MiniLM-L6-v2`), Cosine Similarity, Vector Search & Shape Debugging | Completed |
+| Week 10 | Day 3 | GenAI & Prompt Engineering Assessment: 25 MCQs (Auto-Graded), Prompt Challenge, API Task & Debugging | Completed |
+| Week 10 | Day 4 | Retrieval-Augmented Generation (RAG): Document Chunking, TF-IDF Retrieval, Context Injection & Citations | Completed |
 
 ## 60-Day AI & ML Mastery Program Roadmap
 
